@@ -19,7 +19,8 @@ export async function POST(request) {
         'X-Title': 'Collaborative Editor AI'
       },
       body: JSON.stringify({
-        model: 'deepseek/deepseek-r1:free',
+        // just change modal , check new available model in openrouter website , and update below , if below one stop working
+        model: 'tngtech/deepseek-r1t2-chimera:free',
         messages: [
           {
             role: 'system',
