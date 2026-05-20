@@ -54,7 +54,7 @@ export async function POST(request) {
           'X-Title': 'Collaborative Editor'
         },
         body: JSON.stringify({
-          model: 'tngtech/deepseek-r1t2-chimera:free', 
+          model: 'deepseek/deepseek-v4-flash:free', 
           messages: [
             {
               role: "system",

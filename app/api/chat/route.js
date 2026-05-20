@@ -20,7 +20,7 @@ export async function POST(request) {
       },
       body: JSON.stringify({
         // just change modal , check new available model in openrouter website , and update below , if below one stop working
-        model: 'tngtech/deepseek-r1t2-chimera:free',
+        model: 'deepseek/deepseek-v4-flash:free',
         messages: [
           {
             role: 'system',
